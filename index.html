@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOCUS STUDY - Học tập thông minh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>FOCUS STUDY</h1>
+        <p>Học tập thông minh – Ghi nhớ lâu dài</p>
+    </header>
+
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#study">Học tập</a>
+        <a href="#flashcards">Thẻ ghi nhớ</a>
+        <a href="#progress">Tiến độ</a>
+    </nav>
+
+    <main id="home">
+        <section class="welcome">
+            <h2>Chào mừng bạn đến với FOCUS STUDY!</h2>
+            <p>Nền tảng hỗ trợ học tập, ghi nhớ và ôn luyện hiệu quả.</p>
+        </section>
+
+        <section class="features">
+            <div class="card" id="study">
+                <h3>📚 Học tập</h3>
+                <p>Tạo câu hỏi và luyện tập kiến thức.</p>
+                <button onclick="showStudy()">Bắt đầu học</button>
+            </div>
+
+            <div class="card" id="flashcards">
+                <h3>🧠 Thẻ ghi nhớ</h3>
+                <p>Ôn tập kiến thức bằng flashcard.</p>
+                <button onclick="showFlashcard()">Mở thẻ ghi nhớ</button>
+            </div>
+
+            <div class="card" id="progress">
+                <h3>📊 Tiến độ học tập</h3>
+                <p>Theo dõi kết quả học tập của bạn.</p>
+                <button onclick="showProgress()">Xem tiến độ</button>
+            </div>
+        </section>
+
+        <section class="workspace" id="workspace">
+            <h2>Khu vực học tập</h2>
+            <p>Chọn một chức năng để bắt đầu.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 FOCUS STUDY - Học tập hiệu quả mỗi ngày</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
